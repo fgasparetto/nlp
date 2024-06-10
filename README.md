@@ -34,5 +34,4 @@ This repository contains a collection of Natural Language Processing (NLP) scrip
    - **Description:**
      - Provides auto-completion for text prompt using an Italian model.
 
-Feel free to explore each script for further details and usage instructions.
 
