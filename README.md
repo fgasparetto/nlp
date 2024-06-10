@@ -1,29 +1,26 @@
-# AI Projects Showcase
+# Transformer Libraries Demo Scripts
 
-## Overview
-Welcome to the AI Projects Showcase repository, a curated collection of artificial intelligence projects showcasing the implementation of cutting-edge models for natural language processing, classification, and clustering tasks. Each project provides hands-on examples of various machine learning techniques, from linear regression to advanced text summarization and question answering. Explore the practical applications of state-of-the-art models with these educational and illustrative projects.
+This repository contains a set of Python scripts that demonstrate the usage of transformer libraries for natural language processing tasks. Each script showcases a different function utilizing transformer models. Below are the scripts and their functionalities:
 
+## Scripts:
 
-## Projects
-1. **Linear Regression**
-    - Description: Implementation of linear regression on the California Housing dataset.
-    - Used Libraries: scikit-learn
-2. **Text Summarization**
-    - Description: Text summarization to condense long descriptions.
-    - Used Libraries: transformers
-3. **Question Answering**
-    - Description: Automatic question answering based on a provided context.
-    - Used Libraries: transformers
-4. **Automatic Text Completion**
-    - Description: Text auto-completion using language models.
-    - Used Libraries: transformers
+### 1. `autocomplete.py`
+- **Description:** This script demonstrates the autocomplete feature using transformer models. It prompts the user for input and shows autocomplete suggestions based on the input text.
 
-## Requirements
-- Python 3.x
-- scikit-learn
-- transformers
+### 2. `question_answering.py`
+- **Description:** This script showcases question-answering functionality with transformer models. It allows users to input a context and a question, and returns the answer based on the context provided.
 
-## Installation
-```bash
-pip install -r requirements.txt
+### 3. `sentiment_analysis.py`
+- **Description:** The sentiment analysis script uses transformer models to analyze the sentiment of user-input text. Users are prompted to enter text, and the script provides sentiment analysis results.
 
+### 4. `summarization.py`
+- **Description:** This script highlights text summarization using transformer models. It takes user input, summarizes the text, and displays the summarized content.
+
+### 5. `translation.py`
+- **Description:** The translation script demonstrates language translation capabilities with transformer models. Users enter text in one language, and the script translates it into another language.
+
+## Usage:
+- Each script interacts with the user to showcase the specific functionality of transformer libraries.
+- Users can follow the prompts provided by each script to experience different natural language processing tasks.
+
+Feel free to explore each script to understand how transformer models can be utilized for various NLP tasks.
