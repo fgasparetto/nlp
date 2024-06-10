@@ -1,7 +1,7 @@
 # AI Projects Showcase
 
 ## Overview
-Welcome to the AI Projects Showcase repository, a curated collection of artificial intelligence projects showcasing the implementation of cutting-edge models for natural language processing, classification, and clustering tasks. Each project provides hands-on examples of various machine learning techniques, from linear regression to advanced text summarization and question answering. Dive into the world of AI and explore the practical applications of state-of-the-art models with these educational and illustrative projects.
+Welcome to the AI Projects Showcase repository, a curated collection of artificial intelligence projects showcasing the implementation of cutting-edge models for natural language processing, classification, and clustering tasks. Each project provides hands-on examples of various machine learning techniques, from linear regression to advanced text summarization and question answering. Explore the practical applications of state-of-the-art models with these educational and illustrative projects.
 
 
 ## Projects
