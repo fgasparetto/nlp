@@ -1,28 +1,28 @@
 # AI Projects Showcase
 
 ## Overview
-Questo repository è una raccolta di progetti di intelligenza artificiale che dimostrano l'utilizzo di diversi modelli per l'elaborazione del linguaggio naturale, la classificazione e il clustering.
+This repository is a collection of artificial intelligence projects demonstrating the use of various models for natural language processing, classification, and clustering.
 
-## Progetti
+## Projects
 1. **Linear Regression**
-    - Descrizione: Implementazione di una regressione lineare sul dataset California Housing.
-    - Librerie Utilizzate: scikit-learn
+    - Description: Implementation of linear regression on the California Housing dataset.
+    - Used Libraries: scikit-learn
 2. **Text Summarization**
-    - Descrizione: Sintetizzazione di testo per riassumere lunghe descrizioni.
-    - Librerie Utilizzate: transformers
+    - Description: Text summarization to condense long descriptions.
+    - Used Libraries: transformers
 3. **Question Answering**
-    - Descrizione: Risponditore automatico per domande basate su un contesto fornito.
-    - Librerie Utilizzate: transformers
+    - Description: Automatic question answering based on a provided context.
+    - Used Libraries: transformers
 4. **Automatic Text Completion**
-    - Descrizione: Completamento automatico del testo utilizzando modelli di lingua.
-    - Librerie Utilizzate: transformers
+    - Description: Text auto-completion using language models.
+    - Used Libraries: transformers
 
-## Requisiti
+## Requirements
 - Python 3.x
 - scikit-learn
 - transformers
 
-## Installazione
+## Installation
 ```bash
 pip install -r requirements.txt
 
