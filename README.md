@@ -19,8 +19,3 @@ This repository contains a set of Python scripts that demonstrate the usage of t
 ### 5. `translation.py`
 - **Description:** The translation script demonstrates language translation capabilities with transformer models. Users enter text in one language, and the script translates it into another language.
 
-## Usage:
-- Each script interacts with the user to showcase the specific functionality of transformer libraries.
-- Users can follow the prompts provided by each script to experience different natural language processing tasks.
-
-Feel free to explore each script to understand how transformer models can be utilized for various NLP tasks.
