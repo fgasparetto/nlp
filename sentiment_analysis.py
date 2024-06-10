@@ -10,13 +10,13 @@ def sentiment_analysis(text):
     """
     from transformers import pipeline
 
-    sentiment_analysis = pipeline("sentiment-analysis", model="MilaNLProc/bertino-sentiment")
+    sentiment_analysis = pipeline("sentiment-analysis", model="nlptown/bert-base-multilingual-uncased-sentiment")
 
     result = sentiment_analysis(text)
     return result
 
 # Usage
-text = "I love using transformers library!"
+text = input("Enter the text for sentiment analysis: ")
 result = sentiment_analysis(text)
 print(result)
 

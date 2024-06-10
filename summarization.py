@@ -15,8 +15,10 @@ def text_summarization(text):
     result = summarizer(text, max_length=100, min_length=30, do_sample=False)
     return result[0]['summary_text']
 
-# Usage
-text = "The quick brown fox jumps over the lazy dog. This is a test sentence for summarization."
+# Request user input
+text = input("Insert the text you want to summarize: ")
+
+# Get the text summary
 result = text_summarization(text)
 print(result)
 
